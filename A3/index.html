@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAT Reading Activities</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      background: #eef7ff;
+      color: #111;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 22px;
+    }
+
+    main {
+      width: min(920px, 100%);
+      background: #fff;
+      border: 5px solid #222;
+      border-radius: 18px;
+      box-shadow: 8px 8px 0 #8dbdf0;
+      padding: 24px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(32px, 6vw, 54px);
+      line-height: 1;
+      text-align: center;
+    }
+
+    .subtitle {
+      margin: 0 auto 20px;
+      max-width: 650px;
+      font-size: clamp(18px, 3vw, 24px);
+      font-weight: bold;
+      line-height: 1.3;
+      text-align: center;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    a {
+      min-height: 220px;
+      border: 4px solid #222;
+      border-radius: 14px;
+      background: #fffdf7;
+      color: #111;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 18px;
+      box-shadow: 5px 5px 0 #222;
+    }
+
+    a:focus,
+    a:hover {
+      outline: 6px solid #f6c343;
+    }
+
+    .emoji {
+      font-size: 54px;
+      line-height: 1;
+    }
+
+    h2 {
+      margin: 12px 0 8px;
+      font-size: 28px;
+      line-height: 1.1;
+    }
+
+    p {
+      margin: 0;
+      font-size: 18px;
+      font-weight: bold;
+      line-height: 1.3;
+    }
+
+    .mountain {
+      background: #f8fbff;
+    }
+
+    .corner {
+      background: #fff7c9;
+    }
+
+    .cvc {
+      background: #e9fff0;
+    }
+
+    .note {
+      margin-top: 18px;
+      border: 3px solid #222;
+      border-radius: 12px;
+      background: #f8fbff;
+      padding: 12px;
+      font-size: 16px;
+      text-align: center;
+    }
+
+    @media (max-width: 760px) {
+      body {
+        align-items: flex-start;
+        padding: 12px;
+      }
+
+      main {
+        padding: 14px;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      a {
+        min-height: 160px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>🐱 CAT Reading Activities</h1>
+    <p class="subtitle">Choose your reading activity.</p>
+
+    <section class="cards" aria-label="CAT activity choices">
+      <a class="cvc" href="cvccat.html">
+        <span class="emoji">🐱🔤</span>
+        <span>
+          <h2>CVCcat</h2>
+          <p>Read words, use pictures, and show what you know.</p>
+        </span>
+      </a>
+
+      <a class="corner" href="cornercat.html">
+        <span class="emoji">🐱⛰️</span>
+        <span>
+          <h2>Cornercat</h2>
+          <p>Read the story and answer each page carefully.</p>
+        </span>
+      </a>
+
+      <a class="mountain" href="mountaincat.html">
+        <span class="emoji">🐱🦅</span>
+        <span>
+          <h2>Mountaincat</h2>
+          <p>Read the longer story and use your best thinking.</p>
+        </span>
+      </a>
+    </section>
+
+    <p class="note">Pick one cat to begin.</p>
+  </main>
+</body>
+</html>
